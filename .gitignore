@@ -1,0 +1,38 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Spark and logs
+metastore_db/
+spark-warehouse/
+*.log
+
+# Data artifacts (keep only folder structure in git)
+data/raw/*
+data/processed/*
+data/analytics/*
+data/model/*
+data/plots/*
+!data/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/analytics/.gitkeep
+!data/model/.gitkeep
+!data/plots/.gitkeep
